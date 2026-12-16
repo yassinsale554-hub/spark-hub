@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d19">
+  <title>SPARK HUB | مركز التحكم</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">⚡</div>
+        <div><strong>SPARK HUB</strong><small>مركز التحكم الذكي</small></div>
+      </div>
+      <div class="server-chip"><span class="server-dot"></span><span>لوحة تحكم السيرفر</span><span class="chevron">⌄</span></div>
+      <p class="nav-caption">القائمة الرئيسية</p>
+      <nav class="nav-list">
+        <button class="nav-item active" data-page="home"><span>▦</span> الرئيسية</button>
+        <button class="nav-item" data-page="ai"><span>✦</span> الذكاء الاصطناعي</button>
+        <button class="nav-item" data-page="moderation"><span>⬡</span> الإدارة والحماية</button>
+        <button class="nav-item" data-page="welcome"><span>♧</span> الترحيب والمغادرة</button>
+        <button class="nav-item" data-page="levels"><span>★</span> المستويات والخبرة</button>
+        <button class="nav-item" data-page="games"><span>♟</span> الألعاب</button>
+        <button class="nav-item" data-page="quran"><span>۞</span> القرآن والأذكار</button>
+        <button class="nav-item" data-page="tickets"><span>▤</span> التذاكر</button>
+        <button class="nav-item" data-page="attendance"><span>◷</span> الحضور والانصراف</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="bot-status"><span class="status-light"></span><div><b>حالة SPARK</b><small>واجهة تجريبية — غير متصل</small></div></div>
+        <button class="nav-item" data-page="settings"><span>⚙</span> الإعدادات</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="فتح القائمة">☰</button>
+        <div><span class="eyebrow">مساحة إدارة السيرفر</span><h1 id="pageTitle">الرئيسية</h1></div>
+        <div class="top-actions"><span class="demo-tag">نسخة أولية</span><div class="avatar">S</div></div>
+      </header>
+
+      <section class="page active" id="page-home">
+        <div class="welcome-banner">
+          <div><span class="eyebrow blue">أهلاً بك في SPARK HUB</span><h2>كل أدوات سيرفرك، في مكان واحد.</h2><p>تحكم في إعدادات بوت SPARK من لوحة واحدة سهلة الاستخدام.</p></div>
+          <div class="banner-orb">⚡</div>
+        </div>
+        <div class="section-heading"><div><h2>نظرة عامة</h2><p>ملخص لوحة التحكم التجريبية</p></div></div>
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-icon">◉</span><small>حالة البوت</small><strong>غير متصل</strong><em class="muted">بانتظار الربط</em></article>
+          <article class="stat-card"><span class="stat-icon">▣</span><small>أقسام التحكم</small><strong>9</strong><em>جاهزة للتجهيز</em></article>
+          <article class="stat-card"><span class="stat-icon">✦</span><small>الذكاء الاصطناعي</small><strong>متوقف</strong><em class="muted">لم يتم ربطه بعد</em></article>
+          <article class="stat-card"><span class="stat-icon">◷</span><small>آخر تحديث</small><strong>—</strong><em class="muted">لا توجد بيانات بعد</em></article>
+        </div>
+        <div class="content-grid">
+          <article class="panel"><div class="panel-head"><div><h3>ابدأ الإعداد</h3><p>الخطوات الأساسية لتجهيز لوحة التحكم</p></div><span class="panel-icon">⌁</span></div>
+            <div class="steps">
+              <div class="step"><span>1</span><div><b>رفع ملفات الموقع</b><small>أضف ملفات SPARK HUB إلى استضافة الموقع.</small></div><i>قيد الانتظار</i></div>
+              <div class="step"><span>2</span><div><b>ربط حساب Discord</b><small>تسجيل دخول آمن والتحقق من صلاحيات الإدارة.</small></div><i>قيد الانتظار</i></div>
+              <div class="step"><span>3</span><div><b>ربط البوت وقاعدة البيانات</b><small>توصيل الإعدادات بلوحة SPARK الفعلية.</small></div><i>قيد الانتظار</i></div>
+            </div>
+          </article>
+          <article class="panel quick-panel"><div class="panel-head"><div><h3>اختصارات سريعة</h3><p>انتقل مباشرة إلى القسم</p></div></div>
+            <button class="quick-link" data-go="ai"><span>✦</span><div><b>إعداد الذكاء الاصطناعي</b><small>إعداد روم الشات التلقائي</small></div><strong>←</strong></button>
+            <button class="quick-link" data-go="moderation"><span>⬡</span><div><b>إعدادات الحماية</b><small>إدارة أدوات الإشراف</small></div><strong>←</strong></button>
+            <button class="quick-link" data-go="welcome"><span>♧</span><div><b>رسائل الترحيب</b><small>تخصيص رسائل الأعضاء</small></div><strong>←</strong></button>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="page-ai">
+        <div class="section-heading"><div><h2>الذكاء الاصطناعي</h2><p>إعداد شات تلقائي داخل روم مخصص في ديسكورد.</p></div><span class="pill">قريباً: ربط فعلي</span></div>
+        <article class="panel form-panel">
+          <div class="form-title"><span class="large-icon">✦</span><div><h3>إعداد شات الذكاء الاصطناعي</h3><p>دي واجهة إعداد فقط؛ الحفظ والتشغيل يحتاجان ربط البوت بالخلفية.</p></div></div>
+          <label for="aiChannel">معرّف روم الشات</label>
+          <input id="aiChannel" value="1582857743545405520" inputmode="numeric" placeholder="اكتب معرّف الروم">
+          <label class="toggle-row"><span><b>تفعيل الرد التلقائي</b><small>يرد SPARK على رسائل الأعضاء داخل الروم المحدد.</small></span><input type="checkbox" id="aiToggle"><span class="switch"></span></label>
+          <label for="aiName">اسم المساعد الظاهر</label><input id="aiName" value="CHATGPT" placeholder="اسم المساعد">
+          <button class="primary-btn" id="saveAi">حفظ الإعدادات</button><p class="form-note" id="aiNotice">لن يتم حفظ التغييرات فعلياً قبل ربط الموقع بالبوت.</p>
+        </article>
+      </section>
+
+      <section class="page" id="page-moderation"><div class="section-heading"><div><h2>الإدارة والحماية</h2><p>إعدادات أدوات الإشراف على السيرفر.</p></div></div><div class="placeholder-grid"><article class="panel feature-card"><span>🛡️</span><h3>الحماية التلقائية</h3><p>إعدادات مكافحة السبام والروابط المخالفة.</p><span class="pill">بانتظار الربط</span></article><article class="panel feature-card"><span>📋</span><h3>سجل الأحداث</h3><p>اختيار روم تسجيل الأحداث والتنبيهات.</p><span class="pill">بانتظار الربط</span></article></div></section>
+      <section class="page" id="page-welcome"><div class="section-heading"><div><h2>الترحيب والمغادرة</h2><p>خصص رسائل دخول وخروج الأعضاء.</p></div></div><article class="panel form-panel"><label>رسالة الترحيب</label><textarea placeholder="أهلاً {user} نورت السيرفر!"></textarea><label>معرّف روم الترحيب</label><input placeholder="معرّف الروم"><button class="primary-btn" data-demo>حفظ الإعدادات</button><p class="form-note">واجهة أولية — الربط قيد التجهيز.</p></article></section>
+      <section class="page" id="page-levels"><div class="section-heading"><div><h2>المستويات والخبرة</h2><p>إعداد نظام XP والرتب والمكافآت.</p></div></div><article class="panel feature-card"><span>★</span><h3>نظام المستويات</h3><p>سيتم إضافة التحكم في نقاط الخبرة والرتب من هنا.</p><span class="pill">قيد التجهيز</span></article></section>
+      <section class="page" id="page-games"><div class="section-heading"><div><h2>الألعاب</h2><p>إدارة الألعاب المتاحة لأعضاء السيرفر.</p></div></div><article class="panel feature-card"><span>🎮</span><h3>مكتبة الألعاب</h3><p>تفعيل الألعاب وإعداد قنواتها.</p><span class="pill">قيد التجهيز</span></article></section>
+      <section class="page" id="page-quran"><div class="section-heading"><div><h2>القرآن والأذكار</h2><p>إعداد إذاعات القرآن والتنبيهات الدينية.</p></div></div><article class="panel feature-card"><span>۞</span><h3>إذاعات القرآن الكريم</h3><p>إذاعة القرآن الكريم المصرية وتلاوات الشيخ المنشاوي.</p><span class="pill">قيد التجهيز</span></article></section>
+      <section class="page" id="page-tickets"><div class="section-heading"><div><h2>التذاكر</h2><p>إعداد نظام الدعم واستقبال طلبات الأعضاء.</p></div></div><article class="panel feature-card"><span>🎫</span><h3>نظام التذاكر</h3><p>إعداد التصنيفات وروم استقبال التذاكر.</p><span class="pill">قيد التجهيز</span></article></section>
+      <section class="page" id="page-attendance"><div class="section-heading"><div><h2>الحضور والانصراف</h2><p>متابعة جلسات العمل وساعات الحضور.</p></div></div><article class="panel feature-card"><span>◷</span><h3>سجل الحضور</h3><p>سيظهر سجل الحضور بعد ربط قاعدة بيانات البوت.</p><span class="pill">قيد التجهيز</span></article></section>
+      <section class="page" id="page-settings"><div class="section-heading"><div><h2>الإعدادات</h2><p>إعدادات عامة للوحة SPARK HUB.</p></div></div><article class="panel feature-card"><span>⚙</span><h3>إعدادات لوحة التحكم</h3><p>اللغة العربية واتجاه العرض من اليمين إلى اليسار.</p><span class="pill">مفعّل</span></article></section>
+      <footer>SPARK HUB <span>•</span> مركز التحكم الذكي <span>•</span> نسخة أولية قابلة للتطوير</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

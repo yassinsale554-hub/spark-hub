@@ -1,0 +1,8 @@
+const titles={home:"الرئيسية",ai:"الذكاء الاصطناعي",moderation:"الإدارة والحماية",welcome:"الترحيب والمغادرة",levels:"المستويات والخبرة",games:"الألعاب",quran:"القرآن والأذكار",tickets:"التذاكر",attendance:"الحضور والانصراف",settings:"الإعدادات"};
+function openPage(key){document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));document.querySelectorAll(".nav-item[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===key));const page=document.getElementById("page-"+key);if(page)page.classList.add("active");document.getElementById("pageTitle").textContent=titles[key]||"الرئيسية";document.getElementById("sidebar").classList.remove("open")}
+document.querySelectorAll(".nav-item[data-page]").forEach(b=>b.addEventListener("click",()=>openPage(b.dataset.page)));
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>openPage(b.dataset.go)));
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("sidebar").classList.toggle("open"));
+function toast(message){const t=document.getElementById("toast");t.textContent=message;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2600)}
+document.getElementById("saveAi").addEventListener("click",()=>{const id=document.getElementById("aiChannel").value.trim();if(!/^\d{15,22}$/.test(id)){toast("من فضلك اكتب معرّف روم صحيح.");return}document.getElementById("aiNotice").textContent="تم تجهيز القيم في الواجهة فقط. يلزم ربط الخادم لحفظها في البوت.";toast("الواجهة جاهزة — الحفظ الفعلي يحتاج الربط.");});
+document.querySelectorAll("[data-demo]").forEach(b=>b.addEventListener("click",()=>toast("الحفظ الفعلي سيتاح بعد ربط البوت.")));
